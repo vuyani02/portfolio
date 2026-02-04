@@ -12,10 +12,3 @@ const navBtnDOM = getElement('.nav-btn')
 navBtnDOM.addEventListener('click', () => {
 links.classList.toggle('show-links') 
 })
-
-// const links_1 = getElement('#la')
-// const nav_1 = getElement('#2')
-
-// nav_1.addEventListener('click', () => {
-// links_1.classList.toggle('show-links') 
-// })
